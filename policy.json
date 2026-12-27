@@ -1,5 +1,5 @@
 {
-  "min_supported_version": "4.1.7",
-  "message": "This update names downloaded movies from their post (Hebrew - Original (Year)) and adds security fixes.",
-  "updated_at": "2026-12-27T15:06:11Z"
+  "min_supported_version": "4.1.8",
+  "message": "This update makes downloads share Telegram's rate limit, so they wait less and finish faster.",
+  "updated_at": "2026-12-27T16:49:12Z"
 }
