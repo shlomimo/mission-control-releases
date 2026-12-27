@@ -1,5 +1,5 @@
 {
-  "min_supported_version": "4.1.6",
-  "message": "This update adds a Movies download folder and important security fixes.",
-  "updated_at": "2026-12-27T13:33:38Z"
+  "min_supported_version": "4.1.7",
+  "message": "This update names downloaded movies from their post (Hebrew - Original (Year)) and adds security fixes.",
+  "updated_at": "2026-12-27T15:06:11Z"
 }
